@@ -1,0 +1,29 @@
+先連到tello wifi
+
+如果要啟動高幀率視窗，請安裝 xlaunch
+xlaunch下載連結 : https://sourceforge.net/projects/vcxsrv/
+
+xLaunch 設定參數:
+Multiple windows
+Display number : 0
+Start no client
+Clipboard
+Native opengl
+Disable access control
+
+/*****************************************************************************************/
+
+執行下列指令後啟動軌跡圖
+~/tello_bridge/start_tello.sh
+
+/*****************************************************************************************/
+
+
+
+
+
+
+
+
+
+
